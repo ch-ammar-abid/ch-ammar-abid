@@ -15,10 +15,10 @@
     <a href="https://www.threads.net/@ch_ammar.abid">
       <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
     </a>
-    <a href="https://medium.com/@ch-ammar-abid">
+    <a href="https://medium.com/@chammarabid">
       <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
     </a>
-    <a href="https://tryhackme.com">
+    <a href="https://tryhackme.com/p/ch.ammarabid">
       <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
     </a>
   </p>
