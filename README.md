@@ -38,7 +38,6 @@ I am a **Cybersecurity Student** and **Jr Penetration Tester** focused on **Offe
 
 ```yaml
 name: Ammar Abid
-alias: Denwar
 role: Jr Penetration Tester | DFIR Analyst | Technical Head, Cyber Security Society
 education: B.S. Cybersecurity (Superior University)
 domains:
@@ -51,6 +50,14 @@ currently_building:
   - Custom Recon, Obfuscation & Lab Provisioning Utilities
   - Technical CTF Write-Ups & Offensive Security Walkthroughs
 ```
+
+---
+
+### 🐞 Security Disclosures & Credits
+
+| Target | Advisory / Credit | Vulnerability | Severity | Recognition |
+| :--- | :--- | :--- | :--- | :--- |
+| **WeKan** (v14.09.0) | [GHSA-fcvq-hfx3-www6](https://github.com/wekan/wekan/security/advisories/GHSA-fcvq-hfx3-www6) *(CVE pending)* | `user-miniprofile` DDP publication leaks `authenticationMethod` and `lastConnectionDate` (CWE-200) | Low (CVSS 4.3) | [4-Star Hall of Fame](https://wekan.fi/hall-of-fame/loginmetadatableed/) |
 
 ---
 
@@ -159,32 +166,6 @@ currently_building:
 | **Microsoft Cybersecurity Analyst Professional** | Microsoft | `P0LQBCAFRAU7` · Oct 2024 | Security Operations (SOC), Threat Mitigation, Azure Security |
 | **Google Cybersecurity Professional** | Google | Sep 2024 | Incident Response, SIEM, Network Defense, Linux & SQL |
 | **Ethical Hacker** | Cisco Networking Academy | Sep 2024 | Application Exploitation, Network Auditing, Penetration Testing |
-
----
-
-### 🔬 Security Lab Architecture & Purple-Team Methodology
-
-```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│                        ISOLATED LAB TOPOLOGY (pfSense)                       │
-│                                                                              │
-│   [ Kali Linux (Attacker) ] ──────────┐                                      │
-│                                       ▼                                      │
-│                        [ pfSense Firewall / Router ]                         │
-│                            (192.168.1.1/24 LAN)                              │
-│                                       │                                      │
-│            ┌──────────────────────────┴──────────────────────────┐           │
-│            ▼                                                     ▼           │
-│  [ Windows Server 2025 DC ]                            [ Windows Endpoint ]  │
-│  • Active Directory DS                                 • Sysmon Telemetry    │
-│  • Kerberos / LDAP / SMB                               • Wazuh Agent         │
-│            │                                                     │           │
-│            └──────────────────────────┬──────────────────────────┘           │
-│                                       ▼                                      │
-│                         [ Wazuh SIEM & Indexer ]                             │
-│              (Event Correlation • Custom Rules • Alert Triage)               │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
 
 ---
 
