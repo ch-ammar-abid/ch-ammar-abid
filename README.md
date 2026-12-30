@@ -57,7 +57,7 @@ currently_building:
 
 | Target | Advisory / Credit | Vulnerability | Severity | Recognition |
 | :--- | :--- | :--- | :--- | :--- |
-| **WeKan** (v14.09.0) | [GHSA-fcvq-hfx3-www6](https://github.com/wekan/wekan/security/advisories/GHSA-fcvq-hfx3-www6) *(CVE pending)* | `user-miniprofile` DDP publication leaks `authenticationMethod` and `lastConnectionDate` (CWE-200) | Low (CVSS 4.3) | [4-Star Hall of Fame](https://wekan.fi/hall-of-fame/loginmetadatableed/) |
+| **WeKan** (v14.09.0) | [GHSA-fcvq-hfx3-www6](https://github.com/wekan/wekan/security/advisories/GHSA-fcvq-hfx3-www6) *(CVE pending)* | `user-miniprofile` DDP publication leaks `authenticationMethod` and `lastConnectionDate` (CWE-200) | Moderate (CVSS 4.3) | [4-Star Hall of Fame](https://wekan.fi/hall-of-fame/loginmetadatableed/) |
 
 ---
 
